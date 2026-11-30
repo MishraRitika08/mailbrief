@@ -1,0 +1,31 @@
+What does BaseModel do?
+1. Validates data – checks whether the data matches the defined types.
+2. Converts data – converts compatible inputs into the expected types.
+3. Defines structure – specifies which fields the data must contain.
+4. Provides serialization – converts the model into a dictionary or JSON.
+
+Here BaseModel enables Pydantic to enforce the rules you defined -> BaseModel is the foundation of Pydantic models.
+It allows us to define schemas using Python type annotations and automatically validates, 
+parses and serializes data when instances are created.
+
+ollama pipeline with Pydantic ->
+You ask Ollama:
+Analyze this email. Give me a summary, priority, action items and deadline.
+
+Ollama might return:
+{
+  "summary": "Client wants a meeting on Friday.",
+  "priority": "high",
+  "action_items": ["Reply to client", "Prepare presentation"],
+  "deadline": "2026-12-04"
+}
+
+
+But an LLM is not perfectly reliable. It could return:
+- priority: "urgent" instead of "high".
+- action_items as a string instead of a list.
+- No summary at all.
+- JSON that doesn't follow the format you expect.
+Your Django application cannot blindly trust AI-generated data.
+
+Pydantic lets you define a schema (a set of rules).

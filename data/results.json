@@ -1,0 +1,270 @@
+[
+  {
+    "id": "EM001",
+    "status": "ok",
+    "summary": "Interview scheduled for tomorrow",
+    "category": "action",
+    "action_items": [
+      "Confirm availability"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM002",
+    "status": "ok",
+    "summary": "Python Weekly - Issue 482",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM003",
+    "status": "ok",
+    "summary": "Amazon is offering a sale with up to 70% off various products.",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM004",
+    "status": "ok",
+    "summary": "Submit weekly progress report by 2026-11-30T17:00:00",
+    "category": "urgent",
+    "action_items": [
+      "Submit weekly progress report"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM005",
+    "status": "ok",
+    "summary": "Suspicious login attempt detected on account",
+    "category": "urgent",
+    "action_items": [
+      "Review account security immediately"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM006",
+    "status": "ok",
+    "summary": "GitHub notified the user of new commits in their repository.",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM007",
+    "status": "ok",
+    "summary": "Reminder to complete job application",
+    "category": "action",
+    "action_items": [
+      "Upload resume and submit remaining details"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM008",
+    "status": "ok",
+    "summary": "Spotify is offering a discounted price for Premium subscription.",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM009",
+    "status": "ok",
+    "summary": "The database systems assignment deadline has been extended to December 5.",
+    "category": "information",
+    "action_items": [],
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": "EM010",
+    "status": "ok",
+    "summary": "Payment failed, update payment details required",
+    "category": "action",
+    "action_items": [
+      "Update payment details"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM011",
+    "status": "ok",
+    "summary": "Review and approve Pull Request #245 before it is merged into production.",
+    "category": "action",
+    "action_items": [
+      "Review and approve Pull Request #245"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM012",
+    "status": "ok",
+    "summary": "Newsletter with latest startup and AI news",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM013",
+    "status": "ok",
+    "summary": "Udemy is offering discounted programming and development courses on Cyber Monday.",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM014",
+    "status": "ok",
+    "summary": "Recruiter needs interview availability from the sender by the end of today.",
+    "category": "action",
+    "action_items": [
+      "Please share your availability for the next interview round by the end of today."
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM015",
+    "status": "ok",
+    "summary": "Cloud provider alerts user that their account has reached 95% of its monthly usage limit.",
+    "category": "urgent",
+    "action_items": [
+      "reply to the sender for further information or to request an extension"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM016",
+    "status": "ok",
+    "summary": "LinkedIn sends a notification about new job matching the user's profile",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM017",
+    "status": "ok",
+    "summary": "Try Notion AI for Free",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM018",
+    "status": "ok",
+    "summary": "Reminder to complete annual security training by December 3",
+    "category": "action",
+    "action_items": [
+      "Complete the annual security training module by December 3"
+    ],
+    "deadline": "2026-12-03"
+  },
+  {
+    "id": "EM019",
+    "status": "ok",
+    "summary": "Server outage alert",
+    "category": "urgent",
+    "action_items": [
+      "Check the status of the application"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM020",
+    "status": "ok",
+    "summary": "Join a virtual meetup featuring Django REST Framework talks and networking.",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM021",
+    "status": "ok",
+    "summary": "Exclusive shopping deals available today",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM022",
+    "status": "ok",
+    "summary": "Employee needs to review and digitally sign their offer letter within 48 hours.",
+    "category": "action",
+    "action_items": [
+      "review and digitally sign offer letter"
+    ],
+    "deadline": "2026-12-08"
+  },
+  {
+    "id": "EM023",
+    "status": "ok",
+    "summary": "Passport appointment confirmation",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM024",
+    "status": "ok",
+    "summary": "Password reset request for account",
+    "category": "urgent",
+    "action_items": [
+      "Check account security immediately"
+    ],
+    "deadline": null
+  },
+  {
+    "id": "EM025",
+    "status": "ok",
+    "summary": "Newsletter with recommended articles",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM026",
+    "status": "ok",
+    "summary": "Marketing offer: Save 50% on Professional Certificates",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM027",
+    "status": "ok",
+    "summary": "Reminder to update project task status before today's stand-up",
+    "category": "action",
+    "action_items": [
+      "Update the status of your assigned tasks in the project board"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM028",
+    "status": "ok",
+    "summary": "Large Transaction Alert on your account",
+    "category": "urgent",
+    "action_items": [
+      "Verify this activity immediately"
+    ],
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "EM029",
+    "status": "ok",
+    "summary": "Newsletter update on trending developer discussions",
+    "category": "information",
+    "action_items": [],
+    "deadline": null
+  },
+  {
+    "id": "EM030",
+    "status": "ok",
+    "summary": "Zomato is offering weekend food discounts",
+    "category": "promotion",
+    "action_items": [],
+    "deadline": null
+  }
+]
